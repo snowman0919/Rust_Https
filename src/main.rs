@@ -84,5 +84,5 @@ fn main() {
     }
     
     println!("Done.");
-    println!("{}", N.load(Ordering::SeqCst));
+    println!("{}개의 요청 전송됨!", N.load(Ordering::SeqCst));
 }
